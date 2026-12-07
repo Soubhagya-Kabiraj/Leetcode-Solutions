@@ -48,11 +48,11 @@
 
 ---
 
-## 🧠 LeetCode Topics · 83 Total Problems
+## 🧠 LeetCode Topics · 100+ Total Problems
 
 <!---LeetCode Topics Start-->
 
-### 🗄️ Database · 17  Problems
+### 🗄️ Database 
 
 | # | Problem | Language | Difficulty |
 |---|---------|----------|:---:|
@@ -74,7 +74,7 @@
 | 0181 | [Employees Earning More Than Their Managers](https://github.com/Soubhagya-Kabiraj/Leetcode-Solutions/tree/master/0181-employees-earning-more-than-their-managers) | SQL | `Easy` |
 | 0183 | [Customers Who Never Order](https://github.com/Soubhagya-Kabiraj/Leetcode-Solutions/tree/master/0183-customers-who-never-order) | SQL | `Easy` |
 
-### ➗ Math · 17 Problems
+### ➗ Math 
 
 | # | Problem | Language | Difficulty |
 |---|---------|----------|:---:|
@@ -96,7 +96,7 @@
 | 0070 | [Climbing Stairs](https://github.com/Soubhagya-Kabiraj/Leetcode-Solutions/tree/master/0070-climbing-stairs) | Java | `Easy` |
 | 3870 | [Count Commas in Range](https://github.com/Soubhagya-Kabiraj/Leetcode-Solutions/tree/master/3870-count-commas-in-range) | Java | `Easy` |
 
-### 📦 Array · 43 Problems
+### 📦 Array 
 
 | # | Problem | Language | Difficulty |
 |---|---------|----------|:---:|
@@ -144,7 +144,7 @@
 | 4038 | [Count Integers Appearing in a Single Block](https://github.com/Soubhagya-Kabiraj/Leetcode-Solutions/tree/master/4038-count-integers-appearing-in-a-single-block) | Java | `Easy` |
 | 0119 | [Pascal's Triangle II](https://github.com/Soubhagya-Kabiraj/Leetcode-Solutions/tree/master/0119-pascals-triangle-ii) | Java | `Easy` |
 
-### 🧮 2D Array · 8 Problems
+### 🧮 2D Array 
 
 | # | Problem | Language | Difficulty |
 |---|---------|----------|:---:|
@@ -157,7 +157,7 @@
 | 0048 | [Rotate Image](https://github.com/Soubhagya-Kabiraj/Leetcode-Solutions/tree/master/0048-rotate-image) | Java | `Medium` |
 | 4034 | [Minimum Bishop Moves to Reach Target](https://github.com/Soubhagya-Kabiraj/Leetcode-Solutions/tree/master/4034-minimum-bishop-moves-to-reach-target) | Java | `Medium` |
 
-### 🔤 String · 5 Problems
+### 🔤 String 
 
 | # | Problem | Language | Difficulty |
 |---|---------|----------|:---:|
@@ -167,7 +167,7 @@
 | 0242 | [Valid Anagram](https://github.com/Soubhagya-Kabiraj/Leetcode-Solutions/tree/master/0242-valid-anagram) | Java | `Easy` |
 | 2390 | [Removing Stars from a String](https://github.com/Soubhagya-Kabiraj/Leetcode-Solutions/tree/master/2390-removing-stars-from-a-string) | Java | `Easy` |
 
-### #️⃣ Hashing · 7 Problems
+### #️⃣ Hashing 
 
 | # | Problem | Language | Difficulty |
 |---|---------|----------|:---:|
@@ -179,7 +179,7 @@
 | 1748 | [Sum of Unique Elements](https://github.com/Soubhagya-Kabiraj/Leetcode-Solutions/tree/master/1748-sum-of-unique-elements) | Java | `Easy` |
 | 0202 | [Happy Number](https://github.com/Soubhagya-Kabiraj/Leetcode-Solutions/tree/master/0202-happy-number) | Java | `Easy` |
 
-### 🔍 Binary Search · 6 Problems
+### 🔍 Binary Search 
 
 | # | Problem | Language | Difficulty |
 |---|---------|----------|:---:|
@@ -190,21 +190,21 @@
 | 0162 | [Find Peak Element](https://github.com/Soubhagya-Kabiraj/Leetcode-Solutions/tree/master/0162-find-peak-element) | Java | `Medium` |
 | 0240 | [Search a 2D Matrix II](https://github.com/Soubhagya-Kabiraj/Leetcode-Solutions/tree/master/0074-search-a-2d-matrix-ii) | Java | `Medium` |
 
-### 🔗 Linked List · 2 Problem
+### 🔗 Linked List
 
 | # | Problem | Language | Difficulty |
 |---|---------|----------|:---:|
 | 0206 | [Reverse Linked List](https://github.com/Soubhagya-Kabiraj/Leetcode-Solutions/tree/master/0206-reverse-linked-list) | Java | `Easy` |
 | 0002 | [Add Two Numbers](https://github.com/Soubhagya-Kabiraj/Leetcode-Solutions/tree/master/0002-add-two-numbers) | Java | `Medium` |
 
-### 🔄 Recursion · 1 Problem
+### 🔄 Recursion 
 
 | # | Problem | Language | Difficulty |
 |---|---------|----------|:---:|
 | 0509 | [Fibonacci Number](https://github.com/Soubhagya-Kabiraj/Leetcode-Solutions/tree/master/0509-fibonacci-number) | Java | `Easy` |
 | 0070 | [Climbing Stairs](https://github.com/Soubhagya-Kabiraj/Leetcode-Solutions/tree/master/0070-climbing-stairs) | Java | `Easy` |
 
-### 🧩 Dynamic Programming · 1 Problem
+### 🧩 Dynamic Programming
 
 | # | Problem | Language |
 |:---:|:---|:---:|
